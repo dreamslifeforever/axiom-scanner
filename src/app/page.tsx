@@ -62,7 +62,7 @@ export default function Home() {
         <span className="brand">AXIOM</span>
         <div className="nav-links">
           <span className="ca-chip">CA: TBA</span>
-          <a href="https://x.com/axiom_sol" target="_blank" rel="noopener noreferrer">Twitter</a>
+          <a href="https://x.com/axiomscan" target="_blank" rel="noopener noreferrer">Twitter</a>
         </div>
       </nav>
 
@@ -259,7 +259,7 @@ export default function Home() {
 
       <footer className="bottom">
         <span>AXIOM &middot; $AXIOM &middot; </span>
-        <a href="https://x.com/axiom_sol" target="_blank" rel="noopener noreferrer">@axiom_sol</a>
+        <a href="https://x.com/axiomscan" target="_blank" rel="noopener noreferrer">@axiomscan</a>
       </footer>
     </div>
   )
